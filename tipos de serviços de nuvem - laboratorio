@@ -1,0 +1,26 @@
+# Projeto: Instância SQL no Microsoft Azure
+
+## Descrição
+Este repositório documenta o passo a passo para configuração de uma instância de banco de dados SQL no Azure.
+
+## Pré-requisitos
+- Conta no Microsoft Azure
+- Acesso ao portal https://portal.azure.com
+- Permissões para criar recursos
+
+## Passo a Passo
+
+1. Acesse o portal do Azure
+2. Navegue até 'SQL do Azure'
+3. Clique em '+ Criar' e selecione 'Banco de Dados Individual'
+4. Preencha os dados solicitados (nome, grupo de recursos, servidor, autenticação)
+5. Prossiga até finalizar a criação
+
+## Dicas
+- Guarde o endereço do servidor e o usuário para conexão futura
+- Veja tutorial oficial: [Azure SQL Quickstart](https://learn.microsoft.com/pt-br/azure/azure-sql/managed-instance/instance-create-quickstart?view=azuresql)
+
+
+---
+
+**Autor:** Jenilton S. Cunha
